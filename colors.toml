@@ -1,0 +1,36 @@
+# Vishalakshi Lotus — Bengaluru Dawn Dome
+# Art of Living · Vishalakshi Mantap & Morning Stone Geometry (Sunlit Chalk · Warm Limestone, Saffron Terracotta & Morning Dew)
+mode = "light"
+
+accent = "#9A4A1C"
+selection = "#DED6C8"
+muted = "#7C7366"
+
+background = "#F5F1E9"
+dark_background = "#EAE4D8"
+darker_background = "#DDD5C6"
+lighter_background = "#FBF9F4"
+
+foreground = "#1E1B17"
+dark_foreground = "#585147"
+light_foreground = "#3B352E"
+bright_foreground = "#12100E"
+
+red = "#A63A32"
+yellow = "#855810"
+orange = "#9A4A1C"
+green = "#27634D"
+cyan = "#20606A"
+blue = "#2A5882"
+magenta = "#7E3E66"
+brown = "#6E4930"
+
+bright_red = "#8C2D26"
+bright_yellow = "#6E470B"
+bright_green = "#1D4E3C"
+bright_cyan = "#174C55"
+bright_blue = "#1F4568"
+bright_magenta = "#663052"
+
+hyprland_active_border = "rgba(9a4a1cdd) rgba(27634ddd) 45deg"
+hyprland_inactive_border = "rgba(ccc3b4aa)"
